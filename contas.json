@@ -1,0 +1,33 @@
+[
+
+{
+    "tutular":"Sofia", 
+    "agencia": "12345678",
+    "numero": "1234-5",
+    " CPF" : "12345678910",
+    "saldo" : 20, 
+    "senha" : 1234, 
+    "chavepix": []
+},
+
+{
+    "tutular":"Sofia", 
+    "agencia": "12345678",
+    "numero": "1234-5",
+    " CPF" : "12345678910",
+    "saldo" : 20, 
+    "senha" : 1234, 
+    "chavepix": []
+}, 
+
+{
+    "tutular":"Sofia", 
+    "agencia": "12345678",
+    "numero": "1234-5",
+    " CPF" : "12345678910",
+    "saldo" : 20, 
+    "senha" : 1234, 
+    "chavepix": []
+}
+
+]
